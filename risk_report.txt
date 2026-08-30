@@ -1,0 +1,110 @@
+======================================================================
+                 CYBER SHIELD SME RISK ENGINE
+                    2026-08-31
+======================================================================
+
+COMPANY PROFILE
+--------------------------------------------------
+Name: GreenLeaf Accounting Solutions
+Industry: Financial Services
+Employees: 25
+Report ID: CS-20260831-3055
+
+THREAT ANALYSIS
+--------------------------------------------------
+
+PHISHING
+|-- Risk Score: 16 (HIGH)
+|-- Likelihood: 4/5
+|-- Impact: 4/5
+|-- Category: Social Engineering
+|-- Business Function: All departments
+|-- Vulnerability: No MFA, limited awareness training
+|-- Current Controls: Basic email filtering
+|-- Financial Risk: $45,000.00
+
+RANSOMWARE
+|-- Risk Score: 15 (HIGH)
+|-- Likelihood: 3/5
+|-- Impact: 5/5
+|-- Category: Malware
+|-- Business Function: IT Operations
+|-- Vulnerability: No offline backups, untested restoration
+|-- Current Controls: Weekly backups
+|-- Financial Risk: $35,000.00
+
+INSIDER THREAT
+|-- Risk Score: 12 (MEDIUM)
+|-- Likelihood: 4/5
+|-- Impact: 3/5
+|-- Category: Human Error
+|-- Business Function: All departments
+|-- Vulnerability: No least-privilege enforcement
+|-- Current Controls: Basic access controls
+|-- Financial Risk: $20,000.00
+
+WEAK PASSWORDS
+|-- Risk Score: 12 (MEDIUM)
+|-- Likelihood: 3/5
+|-- Impact: 4/5
+|-- Category: Authentication
+|-- Business Function: All departments
+|-- Vulnerability: No MFA, limited password rotation
+|-- Current Controls: Basic password policy
+|-- Financial Risk: $15,000.00
+
+UNPATCHED SOFTWARE
+|-- Risk Score: 9 (MEDIUM)
+|-- Likelihood: 3/5
+|-- Impact: 3/5
+|-- Category: Technical
+|-- Business Function: IT Operations
+|-- Vulnerability: No automated update management
+|-- Current Controls: Manual patching
+|-- Financial Risk: $12,000.00
+
+FINANCIAL RISK ANALYSIS
+--------------------------------------------------
+Total Estimated Annual Risk: $71,360.00
+
+Top Risks by Financial Impact:
+|-- Phishing: $36,000.00 (Reduced by 20.0% with controls)
+|-- Ransomware: $21,000.00 (Reduced by 20.0% with controls)
+|-- Insider Threat: $16,000.00 (Reduced by 20.0% with controls)
+
+MITIGATION RECOMMENDATIONS
+--------------------------------------------------
+
+Phishing Countermeasures:
+  * Deploy MFA on all accounts
+  * Regular security awareness training
+  * Email filtering solution
+  * Phishing simulation exercises
+
+Ransomware Countermeasures:
+  * Offline encrypted backups
+  * Patch management system
+  * Network segmentation
+  * EDR solution deployment
+
+Insider Threat Countermeasures:
+  * Least privilege access control
+  * User behavior analytics
+  * Access review procedures
+  * Data loss prevention (DLP)
+
+Weak Passwords Countermeasures:
+  * Password policy enforcement
+  * Password manager deployment
+  * MFA implementation
+  * Regular password rotation
+
+Unpatched Software Countermeasures:
+  * Automated patching tool
+  * Vulnerability scanning
+  * Patch priority categorization
+  * Change management process
+
+======================================================================
+END OF REPORT
+======================================================================
