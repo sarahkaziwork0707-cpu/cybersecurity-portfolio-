@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Simulation Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .title {
+            font-size: 2.5em;
+            font-weight: 700;
+            background: linear-gradient(45deg, #e94560, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card-header {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #e94560;
+            font-weight: 600;
+        }
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            background: linear-gradient(45deg, #e94560, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+        }
+        .stat-label {
+            color: rgba(255,255,255,0.7);
+            margin-top: 5px;
+        }
+        .progress-bar {
+            height: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            border-radius: 10px;
+            transition: width 1s ease;
+        }
+        .progress-danger { background: linear-gradient(90deg, #e94560, #ff6b6b); }
+        .progress-warning { background: linear-gradient(90deg, #f9ca24, #f0932b); }
+        .progress-success { background: linear-gradient(90deg, #6ab04c, #badc58); }
+        .participant-list {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .participant-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        @media (max-width: 768px) {
+            .stat-grid { grid-template-columns: repeat(2, 1fr); }
+            .grid { grid-template-columns: 1fr; }
+            .title { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <span class="title">Phishing Simulation Dashboard</span>
+                <p style="color: rgba(255,255,255,0.7);">Q4 2026 Security Awareness</p>
+            </div>
+            <div>
+                <span style="padding: 10px 20px; background: rgba(233,69,96,0.2); border-radius: 20px; border: 1px solid #e94560;">
+                    Security Awareness
+                </span>
+            </div>
+        </div>
+        
+        <div class="stat-grid">
+            <div class="stat-item">
+                <div class="stat-number">8</div>
+                <div class="stat-label">Participants</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">22</div>
+                <div class="stat-label">Emails Delivered</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">5</div>
+                <div class="stat-label">Emails Clicked</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">3</div>
+                <div class="stat-label">Credentials Exposed</div>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="card-header">Key Metrics</div>
+                <div style="margin: 10px 0;">
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>Click Rate</span>
+                        <span>22.7%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-danger" style="width: 23%;"></div>
+                    </div>
+                </div>
+                <div style="margin: 10px 0;">
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>Report Rate</span>
+                        <span>4.5%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-success" style="width: 5%;"></div>
+                    </div>
+                </div>
+                <div style="margin: 10px 0;">
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>Credential Harvest Rate</span>
+                        <span>60.0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-warning" style="width: 60%;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">Participants</div>
+                <div class="participant-list">
+
+                    <div class="participant-item">
+                        <span>Alice Johnson</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Executive</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Bob Smith</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">IT</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Carol Lee</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Finance</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Dave Wilson</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Engineering</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Eva Martinez</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Marketing</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Frank Chen</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">HR</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Grace Kim</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Sales</span>
+                    </div>
+
+                    <div class="participant-item">
+                        <span>Henry Park</span>
+                        <span style="font-size:0.8em; color: rgba(255,255,255,0.5);">Operations</span>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">Phishing Emails</div>
+
+                <div style="padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                    <div><strong>Important: Your password will expire in 24 hours</strong></div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">From: security@company-security.com</div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">Status: Clicked</div>
+                </div>
+
+                <div style="padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                    <div><strong>Urgent: Payroll Update Required</strong></div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">From: hr@company-verification.net</div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">Status: Reported</div>
+                </div>
+
+                <div style="padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                    <div><strong>Meeting Rescheduled - Please Confirm</strong></div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">From: calendar@company-meetings.com</div>
+                    <div style="font-size:0.8em; color: rgba(255,255,255,0.5);">Status: Delivered</div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

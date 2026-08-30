@@ -1,0 +1,41 @@
+============================================================
+PHISHING AWARENESS SIMULATION REPORT
+Campaign: Q4 2026 Security Awareness
+Date: 2026-08-30 20:22:14
+============================================================
+
+PARTICIPANT STATISTICS
+----------------------------------------
+Total Participants: 8
+
+DEPARTMENT BREAKDOWN
+|-- HR: 1
+|-- Finance: 1
+|-- Operations: 1
+|-- Sales: 1
+|-- Executive: 1
+|-- Marketing: 1
+|-- Engineering: 1
+|-- IT: 1
+
+SIMULATION RESULTS
+----------------------------------------
+Emails Delivered: 22
+Emails Clicked: 5
+Emails Reported: 1
+Credentials Entered: 3
+Click Rate: 22.7%
+
+THREAT ANALYSIS
+----------------------------------------
+Credential Harvest Rate: 60.0%
+
+RECOMMENDATIONS
+----------------------------------------
+Based on simulation results:
+  * Implement MFA on all accounts immediately
+  * Schedule mandatory security awareness training
+  * Conduct monthly phishing simulations
+  * Deploy email filtering solutions
+
+============================================================
